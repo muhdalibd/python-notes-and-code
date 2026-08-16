@@ -86,10 +86,15 @@ list2.append(4)
 # Slicing --> range(1, 10)
 
 list1 = [3,4,456,24,312,234,456,42,23]
-print(list1[2:6])   # range(2,6)
-print(list1[2:8:3])   # range(2,8,3)
-print(list1[8:1:-1])   # range(2,8,3)
-print(list1[:5])
-print(list1[6:])
-print(list1[:])
-print(list1[::-1])  # reverse
+# print(list1[2:6])   # range(2,6)
+# print(list1[2:8:3])   # range(2,8,3)
+# print(list1[8:1:-1])   # range(2,8,3)
+# print(list1[:5])
+# print(list1[6:])
+# print(list1[:])
+# print(list1[::-1])  # reverse
+
+
+course_list = ["python", "r", "sql"]
+for index, course in enumerate(course_list):
+    print(course + " index is " + str(index))
